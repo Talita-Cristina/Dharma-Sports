@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharma-Sports</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        body {
+            background-color: black;
+        }
+
+        /* HEADER */
+        .topo {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 60px;
+            background-color: black;
+        }
+
+        .logo {
+            width: 80px;
+        }
+
+        .menu {
+            display: flex;
+            gap: 25px;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: #0f5132;
+            font-weight: 900;
+            font-family: Arial, sans-serif;
+        }
+
+        .menu a:hover {
+            color: #fff;
+            transition: .1s;
+        }
+
+        .carrinho {
+            font-size: 22px;
+            color: white;
+            cursor: pointer;
+        }
+
+        /* CARROSSEL */
+        .teste {
+            background-color: #FFF6F6;
+            padding: 20px 0;
+        }
+
+        .carousel img {
+            height: 500px;
+            object-fit: contain;
+            background-color: #FFF6F6;
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            filter: invert(1);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        footer {
+            background-color: #0f5132;
+        }
+
+        .sobre {
+            display: flex;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TOPO -->
+    <div class="topo">
+        <img src="img/logo.jpg" class="logo">
+
+        <nav class="menu">
+            <a href="#">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+            <a href="#conta">Minha Conta</a>
+        </nav>
+
+        <div class="carrinho" onclick="abrirCarrinho()">
+            <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+    </div>
+
+    <!-- CARROSSEL -->
+    <div class="teste">
+        <div class="container-fluid">
+            <div id="carrosselCamisas" class="carousel slide" data-bs-ride="carousel">
+
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <img src="img/camisa1.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa2.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa3.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa4.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa5.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa6.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa7.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa8.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa11.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa22.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa44.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa55.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa66.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa77.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa88.png" class="d-block w-100">
+                    </div>
+
+                    <div class="carousel-item">
+                        <img src="img/camisa333.png" class="d-block w-100">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carrosselCamisas" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#carrosselCamisas" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </div>
+    </div>
+
+    <!-- SOBRE E CONTATO -->
+    <div class="container">
+        <div class="sobre">
+            <div class="container text-white mt-5" id="sobre">
+                <h2>Sobre a marca</h2>
+
+                <p>
+                    📞 (31) 98264-4787 <br>
+                    📧 contato@dharmasports.com.br <br>
+                    📍 Belo Horizonte - MG
+                </p>
+
+                <p>
+                    Dharma representa propósito, caminho e fazer o certo.
+                </p>
+            </div>
+            <div class="container text-white mt-5" id="contato">
+                <h2>Contato</h2>
+                <p>📞 (31) 98264-4787<br>📧 contato@dharmasports.com.br</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="text-white mt-5 p-4">
+        <div class="container">
+            <h4>Dharma Sports</h4>
+            <p>Camisas esportivas com identidade e propósito.</p>
+            <hr>
+            <p>© 2026 Dharma Sports</p>
+        </div>
+    </footer>
+
+    <!-- CARRINHO -->
+    <div id="carrinhoBox" style="
+position: fixed;
+right: 0;
+top: 0;
+width: 300px;
+height: 100%;
+background: #111;
+color: white;
+padding: 20px;
+display: none;
+z-index: 9999;
+">
+        <h4>🛒 Carrinho</h4>
+        <button onclick="fecharCarrinho()" class="btn btn-danger btn-sm mb-3">Fechar</button>
+        <div id="listaCarrinho"></div>
+    </div>
+
+    <script>
+        let carrinho = [];
+
+        function abrirCarrinho() {
+            document.getElementById("carrinhoBox").style.display = "block";
+            atualizarCarrinho();
+        }
+
+        function fecharCarrinho() {
+            document.getElementById("carrinhoBox").style.display = "none";
+        }
+
+        function atualizarCarrinho() {
+            const lista = document.getElementById("listaCarrinho");
+            lista.innerHTML = "";
+
+            carrinho.forEach(produto => {
+                lista.innerHTML += `<p>${produto.nome} - R$ ${produto.preco}</p>`;
+            });
+        }
+    </script>
+
+</body>
+
+</html>
